@@ -12,7 +12,7 @@ FROM node:26-bookworm-slim
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Versions are tracked by Renovate (see renovate.json).
-ARG T3CODE_VERSION=0.1.13
+ARG T3CODE_VERSION=0.1.14
 ARG OPENCODE_VERSION=2.4.5
 ARG CODEX_VERSION=0.173.0
 ARG CLAUDE_CODE_VERSION=2.1.337
