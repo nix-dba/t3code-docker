@@ -13,7 +13,7 @@ SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
 # Versions are tracked by Renovate (see renovate.json).
 ARG T3CODE_VERSION=0.1.18
-ARG OPENCODE_VERSION=2.6.7
+ARG OPENCODE_VERSION=2.7.0
 ARG CODEX_VERSION=0.180.0
 ARG CLAUDE_CODE_VERSION=2.1.358
 ARG IMAGE_SOURCE=""
